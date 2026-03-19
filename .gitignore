@@ -1,0 +1,22 @@
+# CDK
+cdk/node_modules/
+cdk/dist/
+cdk/cdk.out/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.env
+*.env
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db

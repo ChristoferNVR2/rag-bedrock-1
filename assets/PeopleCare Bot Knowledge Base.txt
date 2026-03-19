@@ -1,0 +1,394 @@
+PeopleCare Bot Knowledge Base
+
+
+
+By Christian Blois
+
+6 min
+
+4
+
+Add a reaction
+Bonzzu Contractor Assistant Knowledge Base — How to Operate Correctly (v1.2)
+Process owner: PeopleCare
+Accounting owner: Rodrigo Montoya
+Primary goal: Help you operate correctly and get paid smoothly every month.
+
+ 
+
+ 
+
+0) Where to go for help (Slack)
+Use Slack only to contact the right owners:
+
+PeopleCare (Paid Time Off, DOFF, BOD, reimbursements requests, policy/process questions): DM PeopleCare
+
+Accounting (invoice submission issues, month-close validation, payment status): DM Rodrigo Montoya
+
+ 
+
+ 
+
+1) The monthly workflow to get paid (what “done” looks like)
+To get paid, you must complete all of these:
+
+BambooHR: request and obtain approval for Paid Time Off / DOFF (if applicable to your contract type).
+
+Jira + Tempo: create your monthly work ticket and log all time correctly (no blanks on weekdays).
+
+Invoice: send a correct invoice where Total Payable Hours match exactly what Accounting computes.
+
+Reimbursements (if any): request approval from PeopleCare and only include approved amounts on your invoice (USD-only).
+
+Deadline expectation (mandatory)
+Latest: day 2 of each month (for the prior month close).
+
+Ideal: everything done in the last 2 days of the month (Tempo + invoice).
+
+If you miss the deadline, Accounting will contact you and require immediate completion. Meeting this deadline is an obligation, not an option.
+
+ 
+
+ 
+
+2) Systems you use (and what each one is for)
+BambooHR (Time Off + Holiday calendar)
+Contractors use BambooHR to:
+
+Request Paid Time Off and DOFF (when eligible)
+
+See your BOD holidays (country/location holiday calendar)
+
+Jira + Tempo (Work hours logging)
+You will:
+
+Create a monthly Jira ticket (one per month) in the correct project
+
+Log all hours in Tempo, linked to the correct Jira ticket(s)
+
+Email (Invoice submission)
+Send your invoice to accounting@bonzzu.com
+
+Send it from your @bonzzu.com email (not a personal email)
+
+Slack
+Use Slack only to:
+
+Ask questions and resolve issues with PeopleCare or Accounting (Rodrigo)
+
+Share evidence when asked (e.g., for client-approved extra hours or reimbursements)
+
+ 
+
+ 
+
+3) Contract type rules (this changes your benefits and expected hours)
+Your contract type determines your benefits and your expected baseline hours.
+
+Full-time contractors
+Baseline theoretical capacity: 8 hours/day
+
+Eligible benefits: Paid Time Off + DOFF + BOD
+
+Paid Time Off entitlement: 80 hours per annual cycle
+
+DOFF entitlement: 40 hours per annual cycle
+
+BOD: holidays based on your approved country/location calendar (see Section 4D)
+
+Part-time contractors
+Baseline theoretical capacity: 4 hours/day
+
+Not eligible for: Paid Time Off, DOFF, or BOD
+
+You should only log worked hours according to your agreed schedule.
+
+If you are unsure whether you are full-time or part-time in Bonzzu’s operating model, ask PeopleCare.
+
+ 
+
+ 
+
+4) Time categories (what they mean + how to log them)
+Important: Every weekday must be covered in Tempo (no blanks), using the correct category and ticket.
+
+A) Project worked hours (client delivery)
+What it is: your delivery work time
+
+Where logged: Tempo (on the correct monthly Jira ticket(s))
+
+Key rules
+
+Log hours under the correct client/project monthly ticket(s)
+
+If you work across multiple clients, split across the correct tickets
+
+B) Paid Time Off (PTO) — full-time only
+What it is: paid time off
+
+Entitlement: 80 hours per annual cycle
+
+Cycle: renews annually based on your individual cycle in BambooHR
+
+Source of Truth: BambooHR approval
+
+What you must do
+
+Request PTO in BambooHR
+
+Wait for approval by PeopleCare
+
+Mirror it in Tempo with the PTO code using exact same dates and hours
+
+Rules
+
+Partial PTO is allowed (e.g., 2 hours)
+
+PTO on a BOD holiday is not allowed
+
+Approved in BambooHR but missing in Tempo → payment is blocked until fixed
+
+C) DOFF (Day Off) — full-time only
+What it is: unpaid day off entitlement
+
+Entitlement: 40 hours per annual cycle (same renewal cycle as PTO)
+
+Source of Truth: BambooHR approval
+
+What you must do
+
+Request DOFF in BambooHR
+
+Wait for approval
+
+Mirror it in Tempo with the DOFF code using exact same dates and hours
+
+Rules
+
+Partial DOFF is allowed
+
+Same-day split with worked hours is allowed (e.g., 1h DOFF + 7h worked)
+
+D) BOD (Blackout Days) — full-time only
+What it is: official holidays for your approved BOD calendar
+
+How your BOD calendar is determined
+
+By default, it is based on your nationality and/or your official residing location.
+
+Some exceptions are explicitly supported: e.g., an Argentinian/Colombian/Ukrainian contractor residing in Spain may follow Spain BODs, if those BODs are approved each year by Bonzzu (via PeopleCare).
+
+Source of Truth: BambooHR holiday calendar (preloaded by PeopleCare)
+
+Tempo logging rule (strict)
+
+On an applicable holiday, log the baseline holiday hours in Tempo using the correct BOD code/ticket.
+
+Rules
+
+Holidays are fixed and not movable (no swapping)
+
+If a client asks you to work on a holiday: log the BOD baseline and also log additional worked hours as project time (as instructed by Accounting/PeopleCare if needed)
+
+ 
+
+ 
+
+5) Jira monthly ticket rules (mandatory)
+To standardize monthly logging, each contractor must manage their monthly Jira ticket:
+
+5.1 Create one ticket per month (per relevant project)
+Create the ticket inside the correct Jira project
+
+Create a new ticket every month
+
+5.2 Ticket title format (strict)
+MM/YYYY - Name Surname
+Example: 02/2026 - Juan Ramirez
+
+5.3 Board workflow responsibility
+You must move your ticket across the board statuses during the month
+
+The ticket should be moved until it is closed when payment is completed (your “month is done” indicator)
+
+If you don’t know which Jira project to use for your monthly ticket, ask PeopleCare or your PM.
+
+ 
+
+ 
+
+6) Tempo rules that most commonly block payments
+Rule 1 — No blanks on weekdays
+Every weekday must be covered in Tempo:
+
+Full-time: baseline is 8h/day covered across worked/PTO/DOFF/BOD as applicable
+
+Part-time: baseline is 4h/day covered with worked time
+
+Rule 2 — BambooHR ↔ Tempo must match for PTO/DOFF/BOD (tolerance = 0)
+If you are full-time:
+
+If BambooHR shows approved PTO/DOFF → Tempo must match exactly
+
+If BambooHR shows a BOD holiday for your approved calendar → you must log it correctly in Tempo
+
+Rule 3 — Correct tickets/codes
+Work hours must be linked to the correct monthly Jira ticket(s)
+
+BOD must correspond to your approved BOD calendar
+
+PTO/DOFF must use the correct codes
+
+ 
+
+ 
+
+7) Client-approved extra hours (requires evidence)
+You cannot work additional hours “by choice.” Additional hours must be driven by a client need and must be provable.
+
+Minimum requirement
+There must be evidence of client approval to work additional hours, for example:
+
+Slack message
+
+Email
+
+Any written confirmation showing the client requested/approved the additional hours
+
+If additional hours are not supported by evidence, Accounting may block month close until clarified.
+
+ 
+
+ 
+
+8) Invoice rules (what Accounting expects)
+8.1 What hours go into the invoice
+Your invoice must include Total Payable Hours, which depend on your contract type:
+
+Full-time
+
+Include: Project worked hours + PTO + BOD
+
+Exclude: DOFF
+
+Part-time
+
+Include: Project worked hours only
+
+(No PTO/DOFF/BOD)
+
+8.2 Required invoice structure (minimum)
+Your invoice must include:
+
+One line item for Total Payable Hours
+
+If you have reimbursements approved by PeopleCare: separate line item(s) for each approved reimbursement amount (USD-only)
+
+Your preferred payment method, plus the information needed to execute it (e.g., account/wallet details required for the transfer)
+
+8.3 Submission rule (strict)
+Send to: accounting@bonzzu.com
+
+From: your @bonzzu.com email
+
+If invoice hours don’t match validated hours → invoice is rejected → you must resend
+
+ 
+
+ 
+
+9) Reimbursements: what contractors should do
+Contractors do not have access to internal approval channels.
+
+How to request a reimbursement
+Message PeopleCare with:
+
+What it is (expense reimbursement or transfer fee reimbursement)
+
+Applicable month
+
+Amount in USD
+
+Clear explanation (why it’s needed)
+
+Evidence (receipt / screenshot / bank proof / link)
+
+If applicable: client request/approval evidence
+
+PeopleCare will manage the approval process internally. Only approved reimbursements should be included on your invoice.
+
+Key rules
+USD-only (no other currencies)
+
+Missing evidence or unclear transfer fee type may cause the reimbursement to be rejected or delayed
+
+Any mismatch between your invoice and the approved reimbursement will block payment until resolved
+
+ 
+
+ 
+
+10) Exception handling (what happens when things don’t match)
+Case A — BambooHR approved but missing in Tempo (full-time)
+You must update Tempo to match BambooHR exactly. Payment is blocked until fixed.
+
+Case B — Tempo shows PTO/DOFF but BambooHR does not (full-time)
+Accounting will ask you to confirm; PeopleCare may create a retroactive BambooHR entry; then Tempo must match.
+
+Case C — Incorrect holiday handling (full-time)
+If you logged a holiday that is not in your approved BOD calendar, or missed one that is, you’ll be asked to correct Tempo.
+
+Case D — Invoice mismatch
+Invoice rejected; you resend the corrected invoice.
+
+Case E — Reimbursement mismatch or missing approval
+Coordinate with PeopleCare to confirm approval; update invoice accordingly.
+
+ 
+
+ 
+
+11) Contractor month-close checklist (copy/paste)
+Before day 2:
+
+Identify your contract type (full-time vs part-time)
+
+BambooHR (full-time only): PTO/DOFF requested and approved; approved BOD calendar understood
+
+Jira: monthly ticket created in correct project with title MM/YYYY - Name Surname
+
+Tempo: no weekday blanks
+
+Tempo (full-time): PTO/DOFF match BambooHR exactly; BOD logged only for approved calendar
+
+Client-approved extra hours (if any): client approval evidence available
+
+Invoice: Total Payable Hours correct for your contract type
+
+Reimbursements (if any): requested via message to PeopleCare; USD-only; evidence provided; included only if approved
+
+Invoice includes preferred payment method + required details
+
+Email invoice to accounting@bonzzu.com from your @bonzzu.com email
+
+Jira ticket moved on the board and closed when payment is completed
+
+ 
+
+ 
+
+12) Quick FAQ
+Q: I’m part-time. Can I request PTO/DOFF or log holidays (BOD)?
+A: No. Part-time contractors do not have PTO/DOFF/BOD benefits in Bonzzu’s operating model.
+
+Q: Can I take PTO/DOFF without approval and fix later?
+A: PTO/DOFF must be approved in BambooHR. If something happened retroactively, coordinate with PeopleCare.
+
+Q: Do US holidays apply to me?
+A: No. Only holidays in your approved BOD calendar apply (based on nationality and/or official residing location).
+
+Q: How do I request reimbursements?
+A: Message PeopleCare with details and evidence. They manage approval internally.
+
+Q: When do I close my monthly Jira ticket?
+A: When Accounting confirms payment has been completed for that month.
